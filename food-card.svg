@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" rx="16" fill="#e8f5e9"/>
+  <circle cx="200" cy="120" r="78" fill="#ffffff" stroke="#198754" stroke-width="4"/>
+  <!-- Meal bowl -->
+  <path d="M135 125 L265 125 Q260 170 200 170 Q140 170 135 125 Z" fill="#198754"/>
+  <circle cx="175" cy="115" r="14" fill="#f59e0b"/>
+  <circle cx="205" cy="110" r="16" fill="#ef4444"/>
+  <circle cx="230" cy="117" r="12" fill="#22c55e"/>
+  <text x="200" y="218" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#14532d">Fresh Surplus Food</text>
+</svg>

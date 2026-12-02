@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 380" width="500" height="380">
+  <rect width="500" height="380" rx="24" fill="#ffffff" fill-opacity="0.14"/>
+  <circle cx="250" cy="185" r="135" fill="#ffffff" fill-opacity="0.95"/>
+  <!-- Basket body -->
+  <path d="M155 180 L345 180 L325 260 Q320 275 305 275 L195 275 Q180 275 175 260 Z" fill="#198754"/>
+  <rect x="145" y="165" width="210" height="22" rx="11" fill="#146c43"/>
+  <!-- Basket stripes -->
+  <line x1="200" y1="195" x2="208" y2="260" stroke="#a7f3d0" stroke-width="5" stroke-linecap="round"/>
+  <line x1="250" y1="195" x2="250" y2="260" stroke="#a7f3d0" stroke-width="5" stroke-linecap="round"/>
+  <line x1="300" y1="195" x2="292" y2="260" stroke="#a7f3d0" stroke-width="5" stroke-linecap="round"/>
+  <!-- Food items inside basket -->
+  <circle cx="205" cy="145" r="24" fill="#dc3545"/>
+  <path d="M205 121 Q215 110 222 118" stroke="#198754" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="255" cy="142" rx="34" ry="24" fill="#f59e0b"/>
+  <path d="M235 135 Q245 126 255 135" stroke="#fef3c7" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="300" cy="148" r="22" fill="#22c55e"/>
+  <!-- Heart above -->
+  <path d="M250 105 C250 105 225 88 225 73 C225 63 233 56 242 56 C247 56 250 60 250 60 C250 60 253 56 258 56 C267 56 275 63 275 73 C275 88 250 105 250 105 Z" fill="#dc3545"/>
+  <text x="250" y="348" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Sharing Food, Spreading Hope</text>
+</svg>
